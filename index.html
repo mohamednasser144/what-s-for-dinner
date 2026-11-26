@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="./style/bootstrap.min.css" />
+    <link rel="stylesheet" href="./style/all.min.css" />
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg app-navbar">
+      <div class="container app-container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+          <span class="brand-mark"><i class="fa-solid fa-utensils"></i></span>
+          <span class="brand-copy">
+            <strong>What's For Dinner</strong>
+            <small>Your daily meal inspiration</small>
+          </span>
+        </a>
+
+        <div class="d-flex align-items-center gap-3 header-actions">
+          <a class="header-icon" href="#" aria-label="Saved recipes"><i class="fa-solid fa-bookmark"></i></a>
+          <a class="header-icon" href="#" aria-label="Recent recipes"><i class="fa-solid fa-clock-rotate-left"></i></a>
+          <a class="header-icon" href="#" aria-label="Settings"><i class="fa-solid fa-gear"></i></a>
+          <span class="profile-avatar" aria-label="Profile">JD</span>
+        </div>
+      </div>
+    </nav>
+
+    <main class="page-content">
+      <div class="container app-container">
+        <article class="recipe-card">
+          <section class="recipe-photo" aria-label="Classic beef burger" id="imgSection">
+           <!-- the content is in JS  file  --> 
+          </section>
+
+          <section class="recipe-details">
+            <div class="recipe-heading" id="infoSection">
+           <!-- the content is in JS  file  --> 
+              
+            </div>
+
+            <ul class="nav nav-tabs recipe-tabs" id="recipeTabs" role="tablist">
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link active"
+                  id="ingredients-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#ingredients"
+                  type="button"
+                  role="tab"
+                  aria-controls="ingredients"
+                  aria-selected="true"
+                >
+                  <i class="fa-solid fa-list-ul"></i> Ingredients
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="instructions-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#instructions"
+                  type="button"
+                  role="tab"
+                  aria-controls="instructions"
+                  aria-selected="false"
+                >
+                  <i class="fa-solid fa-book-open"></i> Instructions
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="nutrition-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#nutrition"
+                  type="button"
+                  role="tab"
+                  aria-controls="nutrition"
+                  aria-selected="false"
+                >
+                  <i class="fa-solid fa-chart-pie"></i> Nutrition
+                </button>
+              </li>
+              <li class="nav-item" role="presentation">
+                <button
+                  class="nav-link"
+                  id="tips-tab"
+                  data-bs-toggle="tab"
+                  data-bs-target="#tips"
+                  type="button"
+                  role="tab"
+                  aria-controls="tips"
+                  aria-selected="false"
+                >
+                  <i class="fa-solid fa-lightbulb"></i> Chef's Tips
+                </button>
+              </li>
+            </ul>
+
+            <div class="tab-content recipe-tab-content">
+              <div class="tab-pane fade show active" id="ingredients" role="tabpanel" aria-labelledby="ingredients-tab" tabindex="0">
+                <!-- Ingredients are inserted from the selected recipe in main.js. -->
+              </div>
+              <div class="tab-pane fade" id="instructions" role="tabpanel" aria-labelledby="instructions-tab" tabindex="0">
+                <!-- Instructions are inserted from the selected recipe in main.js. -->
+              </div>
+              <div class="tab-pane fade" id="nutrition" role="tabpanel" aria-labelledby="nutrition-tab" tabindex="0">
+                <!-- Nutrition is inserted from the selected recipe in main.js. -->
+              </div>
+              <div class="tab-pane fade" id="tips" role="tabpanel" aria-labelledby="tips-tab" tabindex="0">
+                <!-- Chef tips are inserted from the selected recipe in main.js. -->
+              </div>
+            </div>
+
+            <div class="recipe-footer">
+              <button class="btn another-recipe" type="button" onclick="getRandomRecipe()">
+                <i class="fa-solid fa-arrows-rotate"></i> Try Another Recipe
+              </button>
+            </div>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <script src="./JS/bootstrap.bundle.min.js"></script>
+    <script src="./JS/main.js"></script>
+  </body>
+</html>
